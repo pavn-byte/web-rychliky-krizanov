@@ -3,7 +3,7 @@
 }
 
 header{
-    padding: 2px;
+    padding: 0px;
     text-align: center;
 }
 nav{
@@ -11,7 +11,7 @@ nav{
     justify-content: center;
     gap: 35px;
     text-align: center;
-    padding: 15px 50px 35px 50px;
+    padding: 30px 50px 30px 50px;
     margin: 0px;
 }
 a.nav   {
@@ -30,10 +30,14 @@ h1 {
     text-align: center;
     font-size: 30px;    
 }
+#vlevo  {
+    text-align: left;
+    font-size: 26px
+}
 h2,h3 {
     padding: 10px;
     text-align: left;
-    font-size: 21px;
+    font-size: 17px;
 }
 main{
     padding: 15px 50px 15px 50px;
@@ -45,8 +49,8 @@ body {
     background-color: #83cdff;
     color: black;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    text-align: center;
-    font-size: 17.5px;
+    text-align: left;
+    font-size: 14.7px;
     line-height: 1.35;
     text-decoration: none;
     margin: 0px;
@@ -54,44 +58,46 @@ body {
 
 }
 #obsah  {
-    max-width: 1200px;
+    max-width: 1050px;
     margin: 0 auto;
     background-color: rgb(255, 252, 246);
     padding: 20px;
-    min-width: 635px;
-    max-width: 1240px;
+    min-width: 300px;
+    max-width: 1050px;
 }
 footer  {
     padding: 25px;
 }
 
-h1 + p {
-    font-style:italic;
-    font-size: larger;
-}
 
 div.podpis{
     text-align: left;
 }
-
+#podtrzeno  {
+    text-decoration: underline;
+    font-size: 17px
+}
 table   {
     border-collapse: collapse;
     width: 40%;
-    border: 1px solid black
+    border: 1px solid black;
+}
+table.big   {
+    width: 80%;
+    padding: 5px, 15px, 5px, 15px;
 }
 th, td  {
     border: 1px solid black;
     padding: 5px;
 }
-
 table.R {
     float: right;
-    padding: 5px 10px 5px 10px;
+    padding: 5px 150px 5px 10px;
 }
 
 table.L {
     float:left;
-    padding: 5px 10px 5px 10px;
+    padding: 5px 10px 5px 150px;
 }
 
 li  {
@@ -121,8 +127,11 @@ mark    {
     border-radius: 4px;
 }
 
+tr.zlute    {
+    background-color: yellow;
+}
 
-@media screen and (max-width: 635px) {
+@media screen and (max-width: 300px) {
     nav {
         flex-direction: column;
         gap: 0;
