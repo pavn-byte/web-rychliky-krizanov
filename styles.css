@@ -97,12 +97,12 @@ th, td  {
 }
 table.R {
     float: right;
-    padding: 5px 1px 5px 1px;
+    padding: 5px 5px 5px 5px;
 }
 
 table.L {
     float:left;
-    padding: 5px 1px 5px 1px;
+    padding: 5px 5px 5px 5px;
 }
 
 li  {
