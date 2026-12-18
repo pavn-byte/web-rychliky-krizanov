@@ -79,7 +79,7 @@ div.podpis{
 }
 table   {
     border-collapse: collapse;
-    width: 40%;
+    width: 49%;
     border: 1px solid black;
 }
 table.big   {
@@ -92,12 +92,12 @@ th, td  {
 }
 table.R {
     float: right;
-    padding: 5px 150px 5px 10px;
+    padding: 5px 1px 5px 1px;
 }
 
 table.L {
     float:left;
-    padding: 5px 10px 5px 150px;
+    padding: 5px 1px 5px 1px;
 }
 
 li  {
