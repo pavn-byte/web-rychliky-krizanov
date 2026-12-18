@@ -79,11 +79,16 @@ div.podpis{
 }
 table   {
     border-collapse: collapse;
-    width: 49%;
     border: 1px solid black;
 }
+
+#small   {
+    width: 49%;
+    max-width: 350px;
+}
 table.big   {
-    width: 80%;
+    width: 100%;
+    max-width: 800px;
     padding: 5px, 15px, 5px, 15px;
 }
 th, td  {
