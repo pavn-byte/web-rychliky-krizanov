@@ -73,7 +73,7 @@ footer  {
 div.podpis{
     text-align: left;
 }
-#podtrzeno  {
+.podtrzeno  {
     text-decoration: underline;
     font-size: 17px
 }
@@ -82,14 +82,14 @@ table   {
     border: 1px solid black;
 }
 
-#small   {
+.small   {
     width: 49%;
     max-width: 350px;
 }
 table.big   {
     width: 100%;
     max-width: 800px;
-    padding: 5px, 15px, 5px, 15px;
+    padding: 5px 15px 5px 15px;
 }
 th, td  {
     border: 1px solid black;
@@ -97,12 +97,12 @@ th, td  {
 }
 table.R {
     float: right;
-    padding: 5px 5px 5px 5px;
+    padding: 5px 1px 5px 1px;
 }
 
 table.L {
     float:left;
-    padding: 5px 5px 5px 5px;
+    padding: 5px 1px 5px 1px;
 }
 
 li  {
@@ -141,4 +141,73 @@ tr.zlute    {
         flex-direction: column;
         gap: 0;
     }
+}
+
+
+/* ===== Archiv (přidáno) ===== */
+nav {
+    flex-wrap: wrap;               /* 4 odkazy se na úzkém displeji zalomí */
+}
+
+.drobecky {
+    font-size: 13px;
+    color: #555555;
+    margin: 0 0 10px 0;
+}
+
+.datum {
+    text-align: center;
+    color: #555555;
+    margin-top: -5px;
+}
+
+.archiv-pozn {
+    background-color: #eaf5ff;
+    border-left: 4px solid #0069af;
+    padding: 8px 12px;
+    font-size: 13px;
+}
+
+.zpet {
+    margin-top: 30px;
+}
+
+ul.archiv-seznam {
+    list-style: none;
+    padding: 0;
+}
+
+ul.archiv-seznam li {
+    padding: 8px 10px;
+    border-bottom: 1px solid #dddddd;
+}
+
+ul.archiv-seznam li:last-child {
+    border-bottom: none;
+}
+
+ul.archiv-seznam li:hover {
+    background-color: #f0f7ff;
+}
+
+ul.archiv-seznam h3 {
+    padding: 0;
+    margin: 0 0 4px 0;
+    font-size: 17px;
+}
+
+ul.archiv-seznam .meta {
+    margin: 0;
+    font-size: 13px;
+    color: #555555;
+}
+
+/* Novinky: jednotlivé záznamy oddělené čárou (operátor +) */
+article.novinky section + section {
+    border-top: 1px solid #dddddd;
+    margin-top: 10px;
+}
+
+article.archivni q {
+    font-style: italic;
 }
