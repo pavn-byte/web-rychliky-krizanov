@@ -211,3 +211,9 @@ article.novinky section + section {
 article.archivni q {
     font-style: italic;
 }
+
+/* Text pod tabulkami: vždy až pod oběma (zruší obtékání floatů, i na mobilu) */
+.pod-tabulkami {
+    clear: both;
+    padding-top: 20px;
+}
