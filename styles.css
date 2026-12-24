@@ -117,6 +117,9 @@ em {
 img {
     max-width: 100%;
 }
+.hlavni    {
+    max-width: 1020px;
+}
 
 mark    {
     color: white;
