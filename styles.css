@@ -11,7 +11,7 @@ nav{
     justify-content: center;
     gap: 35px;
     text-align: center;
-    padding: 24px 40px 24px 40px;
+    padding: 24px;
     margin: 0px;
 }
 a.nav   {
@@ -41,13 +41,16 @@ h2,h3 {
     font-size: 17px;
 }
 main{
-    padding: 15px 50px 15px 50px;
-    border: 200px;
+    padding: 15px;
+    border: 5px;
     margin: 0px;
 }
 
 body {
+    background-color: #329cff;
+    /*
     background-color: #83cdff;
+    */
     color: black;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     text-align: left;
@@ -59,10 +62,9 @@ body {
 
 }
 #obsah  {
-    max-width: 1050px;
     margin: 0 auto;
     background-color: rgb(255, 250, 247);
-    padding: 20px;
+    padding: 16px;
     min-width: 300px;
     max-width: 1000px;
 }
@@ -119,7 +121,8 @@ img {
     max-width: 100%;
 }
 .hlavni  {
-    max-width: 1090px;
+    max-width: 85%;
+    min-width: 1%;
 }
 
 #move {
