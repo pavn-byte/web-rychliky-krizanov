@@ -17,9 +17,10 @@ nav{
 a.nav   {
     text-decoration: none;
     font-size: 17px;
+    color: black;
 }
 a   {
-    color: #000000;
+    color: #0334e6;
     transition: color 0.26s;
 }
 a:hover {
@@ -121,8 +122,8 @@ img {
     max-width: 100%;
 }
 .hlavni  {
-    max-width: 85%;
-    min-width: 1%;
+    max-width: 68%;
+    min-width: 250px;
 }
 
 #move {
