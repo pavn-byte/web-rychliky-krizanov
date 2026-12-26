@@ -1,0 +1,43 @@
+/* Patička: stejná šířka jako bílý obdélník (#obsah), nahoře 40 px modré mezery */
+footer {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 320px 0 25px 0;
+}
+
+/* Karta se statistikami (patička) */
+#statistiky {
+    max-width: 260px;
+    margin: 0 0 0 auto;        /* doprava, shodně s pravým okrajem bílého obdélníku */
+    padding: 8px 16px 12px 16px;
+    background-color: rgb(255, 252, 246);
+    /*
+    border-radius: 6px;
+    */
+}
+
+#statistiky > h2 {
+    padding: 0;
+    margin: 16px 0 8px 0;
+    font-size: 20px;
+    font-weight: normal;
+    color: #000000;
+    text-align: left;
+}
+
+#statistiky dl {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 6px 8px;
+    margin: 0;
+}
+
+#statistiky dt {
+    font-weight: bold;
+    color: #000000;
+}
+
+#statistiky dd {
+    margin: 0;
+    color: #000000;
+}

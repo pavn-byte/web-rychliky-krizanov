@@ -8,6 +8,7 @@
         <link rel="stylesheet"
         type="text/css"
         href="styles.css">
+        <link rel="stylesheet" type="text/css" href="statistiky.css">
     </head>
 
     <body>
@@ -30,7 +31,7 @@
         <main id="obsah">
 
             <p>
-                Od nového <a href="https://www.spravazeleznic.cz/cestujici/jizdni-rad/navrh-jizdniho-radu-na-rok-2027">jízdního řádu</a>, tj. od 13 prosince <strong>se ruší</strong> z rozhodnutí Ministerstva dopravy zastavování rychlíků v Křižanově!           
+                Od nového <a href="https://www.spravazeleznic.cz/cestujici/jizdni-rad/navrh-jizdniho-radu-na-rok-2027">jízdního řádu</a>, tj. od 13. prosince <strong>se ruší</strong> z rozhodnutí Ministerstva dopravy zastavování rychlíků v Křižanově!           
             </p>
             <section>
                 <h2>Rychlíky</h2>
@@ -94,6 +95,22 @@
             </section>
             <h3>Neváhejte se jich ptát.</h3>     
         </main>
-        <footer></footer>
+        <footer>
+            <section id="statistiky">
+                <h2>Statistiky</h2>
+                <dl>
+                    <dt>Celkem:</dt>
+                    <dd id="stat-celkem">…</dd>
+                    <dt>Měsíc:</dt>
+                    <dd id="stat-mesic">…</dd>
+                    <dt>Den:</dt>
+                    <dd id="stat-den">…</dd>
+                </dl>
+            </section>
+        </footer>
+        <!-- Čítač návštěv (GoatCounter) -->
+        <script data-goatcounter="https://pavel.goatcounter.com/count"
+                async src="https://gc.zgo.at/count.js"></script>
+        <script src="statistiky.js" defer></script>
     </body>
 </html>
